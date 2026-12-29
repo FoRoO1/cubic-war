@@ -1,0 +1,23 @@
+{
+  "name": "cubic-war",
+  "productName": "CubicWar",
+  "version": "1.0.0",
+  "description": "Wave-survival first-person shooter",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "game": "node make-game.js",
+    "start": "npm run game && electron .",
+    "build:win": "npm run game && electron-packager . CubicWar --platform=win32 --arch=x64 --out=dist --overwrite --no-asar --icon=icon.ico --prune=true --ignore=\"^/(dist|steam|web|out|output|node_modules/(@electron|@electron-internal|@isaacs|@malept|@types|@xmldom|undici-types))($|/)\"",
+    "build:web": "node make-game.js"
+  },
+  "dependencies": {
+    "steamworks.js": "^0.4.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2",
+    "peer": "^1.0.2",
+    "peerjs": "^1.5.4"
+  }
+}
