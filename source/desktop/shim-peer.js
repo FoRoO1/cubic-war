@@ -1,6 +1,7 @@
 // Parties over WebRTC (PeerJS). The first player to claim a code relays messages to the others.
 (() => {
   if (!window.Peer) return;
+  window.PEERSHIM = true;
   const open = id => new Promise((ok, no) => {
     const peer = id ? new Peer(id, window.PEER_OPTIONS) : new Peer(window.PEER_OPTIONS);
     const timer = setTimeout(() => { peer.destroy(); no(new Error('timeout')); }, 12000);

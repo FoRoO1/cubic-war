@@ -4,6 +4,8 @@ A free wave-survival FPS with 18 weapons, 6 maps and co-op for up to 4 players.
 
 **Play in your browser:** https://foroo1.github.io/cubic-war/
 
+Text chat: press T or Enter. Voice chat: join it in a party, then hold V to talk.
+
 **Download:**
 
 - [CubicWar-web.zip](https://github.com/FoRoO1/cubic-war/raw/main/CubicWar-web.zip): unzip (keep both files together) and open `index.html` in Chrome, Edge or Firefox. Needs an internet connection. Parties work.
